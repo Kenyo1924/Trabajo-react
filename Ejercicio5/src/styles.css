@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial; background: #f6f8fb; color: #1f2937; }
+
+.page { max-width: 800px; margin: 40px auto; padding: 0 16px; }
+h1 { margin: 0 0 16px; }
+
+.table-wrap { overflow-x: auto; }
+.tabla { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 8px 20px rgba(0,0,0,0.06); border-radius: 8px; overflow: hidden; }
+
+.tabla thead th { background: #ff8c61; color: #fff; text-align: left; padding: 10px 12px; font-weight: 700; }
+.tabla td { padding: 10px 12px; border: 1px solid #f3b39e; }
+.tabla tbody tr:nth-child(odd) { background: #fffaf7; }
+
+.btn { padding: 6px 10px; border: 1px solid #9ca3af; background: #f3f4f6; color: #111827; border-radius: 6px; font-weight: 600; cursor: pointer; }
+.btn:hover { background: #e5e7eb; }
+

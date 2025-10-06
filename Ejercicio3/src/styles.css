@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial; background: #f5f7fb; color: #1f2937; }
+
+.padre { max-width: 760px; margin: 40px auto; background: #ffffff; border-radius: 12px; padding: 24px; box-shadow: 0 10px 24px rgba(0,0,0,0.08); }
+.padre .sub { color: #6b7280; margin-top: 0; }
+
+.hijo { margin-top: 20px; background: #eef6ff; border: 1px solid #cde3ff; padding: 16px; border-radius: 10px; }
+.form { display: flex; gap: 10px; margin-top: 10px; }
+.form input { flex: 1; padding: 10px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 14px; }
+.form button { padding: 10px 14px; border-radius: 8px; border: none; background: #2563eb; color: white; font-weight: 600; cursor: pointer; }
+.form button:hover { background: #1d4ed8; }
+
+.panel { margin-top: 20px; display: flex; align-items: center; gap: 10px; background: #f9fafb; border: 1px solid #e5e7eb; padding: 12px 14px; border-radius: 8px; }
+.panel .label { color: #6b7280; }
+.panel .value { font-weight: 700; color: #111827; }
+

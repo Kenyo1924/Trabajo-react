@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial; background: #f6f8fb; color: #111827; }
+
+.wrap { max-width: 900px; margin: 40px auto; padding: 0 16px; }
+h1 { margin: 0 0 16px; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 820px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+
+.caja { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.05); }
+.hijo h2 { margin: 0 0 12px; }
+
+.form { display: grid; gap: 10px; }
+label { display: grid; gap: 6px; font-size: 14px; color: #374151; }
+input { padding: 10px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 14px; }
+.hint { color: #6b7280; font-size: 13px; }
+
+.card { margin-top: 8px; background: #f9fafb; border: 1px solid #e5e7eb; padding: 14px; border-radius: 10px; }
+.card h3 { margin: 0 0 8px; font-size: 1rem; }
+
